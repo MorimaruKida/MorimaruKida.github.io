@@ -29,7 +29,7 @@ by Ryu Sumioka and Reika Nishida
 DOM is interesting because it is complex and each molecule has its structure and function. It seems a daunting task to fully understand its complexity if such is possible at all. Diversification of DOM is mediated by a complex interplay with microbes in water. It is now possible to study this close relationship between DOM and microbes through a combination of high-resolution techniques such as FT-ICR MS and metagenomics. We have been working on this theme in Lake Biwa, the largest lake in Japan, since 2022, in collaboration with aquatic organic geochemist [Yasuhiko Yamaguchi](https://sites.google.com/view/y-t-yamaguchi/home-english/about-me?authuser=0) and aquatic microbiologist [Yusuke Okazaki](https://yusukeokazaki.weebly.com/profile-english.html).
 
 #### Selected publications
-* [Couples in the deep: dissolved organic and microbial communities in the oxygenated hypolimnion of a deep freshwater lake](https://www.biorxiv.org/content/10.1101/2025.09.23.678040v1.abstract)
+* [Couples in the deep: dissolved organic and microbial communities in the oxygenated hypolimnion of a deep freshwater lake](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lno.70374)
 * [Reframing natural organic matter research through compositional data analysis](https://eartharxiv.org/repository/view/10506/)
 
 ***
