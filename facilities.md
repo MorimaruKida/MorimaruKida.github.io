@@ -6,9 +6,10 @@ subtitle: Instruments in our lab
 ***
 ## Own instruments
 ### Analysis
-EA-IRMS (Elementar isoprime visION)             |  LC-ICP-MS (PerkinElmer)
+
+EA-IRMS (Elementar isoprime visION)        |  LC-ICP-MS (PerkinElmer)
 :-------------------------:|:-------------------------:
-![EA-IRMS](/assets/img/IMG20260731135238.jpg)  |  ![LC-ICP-MS](/assets/img/DSCF9979.jpg)
+![Elementer](/assets/img/IMG20260731135238.jpg)  |  ![PerkinElmer](/assets/img/DSCF9979.jpg)
 
 
 Elemental analyzer (Elementar Vario EL Cube)        |  Elemental analyzer (PerkinElmer 2400II)
