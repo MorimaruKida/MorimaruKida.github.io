@@ -121,8 +121,3 @@ data processing by [ICBM-OCEAN](https://uol.de/en/icbm/marine-geochemistry/resea
 
 ![AMS](/assets/img/IMG20221101143457.jpg)![AMS](/assets/img/IMG20221031101406.jpg)
 
-
-**EA-IRMS (Thermo Finngan DELTA plus)**
-
-![EA-IRMS](/assets/img/1639377833528.jpg)
-
