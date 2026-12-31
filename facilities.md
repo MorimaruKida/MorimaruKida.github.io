@@ -121,9 +121,6 @@ data processing by [ICBM-OCEAN](https://uol.de/en/icbm/marine-geochemistry/resea
 
 ![AMS](/assets/img/IMG20221101143457.jpg)![AMS](/assets/img/IMG20221031101406.jpg)
 
-***
-## Access at Gifu University
-### Collaborative research with [Ohtsuka Group](https://www.green.gifu-u.ac.jp/~ohtsuka_lab/top.html) at River Basin Research Center
 
 **EA-IRMS (Thermo Finngan DELTA plus)**
 
